@@ -1,0 +1,19 @@
+# Keep the repo clean: only static site + workflows + docs
+# Include public/ and .github/; ignore server-side and misc files
+
+# Server-side artifacts (not needed for GitHub Pages)
+/data/
+/views/
+/server.js
+
+# Node project files (unused for static Pages deploy)
+/package.json
+/package-lock.json
+
+# Archives
+/resource_portal.zip
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
